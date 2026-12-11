@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "sourdough starter feedings pipeline built with Pixeltable"
+abstract: "A bakery's sourdough starter feeding log migrated from SQLite and a CSV export into Pixeltable: hourly rise readings become one Array column, and hydration, peak rise and vigor are computed columns."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-sourdough-starter-ledger"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-11
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "etl"
+  - "sourdough"
+  - "baking"
+  - "sqlite"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
